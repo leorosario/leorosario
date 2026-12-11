@@ -3,7 +3,9 @@
 
 ### Analista de Sistemas | Desenvolvedor de Software | Servidor Público
 
-Especialista em Engenharia de Software e Desenvolvimento Web Full Stack, atualmente atuando como Especialista em Gestão de Saúde.
+Bacharel em Ciência da Computação, especialista em Engenharia de Software e Desenvolvimento Web Full Stack.
+
+Atualmente, atuo como Especialista em Gestão de Saúde — Analista de Sistemas.
 
 Minha atuação profissional é voltada ao desenvolvimento e à manutenção de sistemas, integração de serviços, automação de processos e modernização de soluções tecnológicas.
 
@@ -26,19 +28,23 @@ Acredito na tecnologia como instrumento de inovação, eficiência e transforma�
 
 ---
 
+
 ## 🎓 Formação acadêmica
 
 ### Pós-graduação em Engenharia de Software
-
-- Universidade Pitágoras Unopar Anhanguera.
-- Especialização Lato Sensu.
-- Concluída em 2023.
+**Universidade Pitágoras Unopar Anhanguera**
+- Especialização Lato Sensu
+- Concluída em 2023
 
 ### Pós-graduação em Desenvolvimento Web Full Stack
+**Universidade Pitágoras Unopar Anhanguera**
+- Especialização Lato Sensu
+- Concluída em 2023
 
-- Universidade Pitágoras Unopar Anhanguera.
-- Especialização Lato Sensu.
-- Concluída em 2023.
+### Bacharelado em Ciência da Computação
+**Universidade Luterana do Brasil (ULBRA) — Gravataí/RS**
+- Graduação
+- Concluída em 2021
 
 ---
 
@@ -144,9 +150,8 @@ Conheça mais sobre meus projetos no meu website:
 
 ## 📊 Atividade no GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=leorosario&show_icons=true&theme=transparent&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-</p>
+[![Contribuições](https://img.shields.io/badge/Minhas_contribuições-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leorosario?tab=overview)
+[![Repositórios](https://img.shields.io/badge/Meus_repositórios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leorosario?tab=repositories)
 
 ---
 
