@@ -51,6 +51,22 @@ Acredito que a tecnologia deve simplificar processos, solucionar problemas reais
 ![LDAP](https://img.shields.io/badge/LDAP-00599C?style=for-the-badge)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
 
+
+### Conhecimentos complementares
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=dotnet&logoColor=white)
+
+Ao longo da minha formação acadêmica e dos meus estudos
+independentes, adquiri conhecimentos em outras linguagens
+de programação:
+
+- **C:** formação acadêmica.
+- **Java:** formação acadêmica.
+- **C#:** estudos independentes e desenvolvimento do
+  Trabalho de Conclusão de Curso (TCC).
+
 ---
 
 ## 🎯 Áreas de atuação e interesse
